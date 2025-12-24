@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <style>
+        /* animation-name property */
+        .box {
+            animation-name: moveRight;
+            animation-duration: 2s;
+            animation-iteration-count: infinite;
+            animation-direction: alternate;
+        }
+
+        @keyframes moveRight {
+            from {
+                transform: translateX(0)
+            }
+
+            to {
+                transform: translateX(500px);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box">
+        <img src="/images/jasmine.jpg" width="320" height="430">
+    </div>
+
+</body>
+
+</html>

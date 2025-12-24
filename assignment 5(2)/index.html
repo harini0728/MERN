@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login & Signup</title>
+</head>
+<body>
+
+<!-- LOGIN FORM -->
+<div id="loginBox" class="box">
+  <h2>Login</h2>
+  <input type="text" id="loginUser" placeholder="Username">
+  <br>
+  <input type="password" id="loginPass" placeholder="Password">
+  <br>
+  <button id="loginBtn">Login</button>
+  <p class="message" id="loginMessage"></p>
+  <p>Don't have an account? <a id="showSignupLink">Signup</a></p>
+</div>
+
+<!-- SIGNUP FORM -->
+<div id="signupBox" class="box">
+  <h2>Signup</h2>
+  <input type="text" id="signupUser" placeholder="Username">
+  <br>
+
+  <input type="password" id="signupPass" placeholder="Password">
+  <br>
+
+  <input type="email" id="signupmail" placeholder="Email">
+  <br>
+
+  <input type="text" id="number" placeholder="Phone Number">
+  <br>
+  <button id="signupBtn">Signup</button>
+  <p class="message" id="signupMessage"></p>
+  <p>Already have an account? <a id="showLoginLink">Login</a></p>
+</div>
+
+<script src="index.js"></script>
+</body>
+</html>

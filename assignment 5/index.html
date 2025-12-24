@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Login / Sign Up</title>
+  <link rel="stylesheet" href="style.css" >
+</head>
+<body>
+
+  <!-- Login Form -->
+  <div class="container" id="loginBox">
+    <h2>Login</h2>
+    <input type="text" id="loginUser" placeholder="Username" />
+    <input type="password" id="loginPass" placeholder="Password" />
+    <button onclick="login()">Login</button>
+    <div class="link" onclick="showSignup()">Don't have an account? Sign Up</div>
+  </div>
+
+  <!-- Signup Form -->
+  <div class="container" id="signupBox" style="display:none;">
+    <h2>Sign Up</h2>
+    <input type="text" id="signupUser" placeholder="Username" />
+    <input type="password" id="signupPass" placeholder="Password" />
+    <input type="email" id="signupmail" placeholder="Email" />
+    <input type="number" id="signupnumber" placeholder="Number" />
+    <button onclick="signup()">Sign Up</button>
+    <div class="link" onclick="showLogin()">Already have an account? Login</div>
+  </div>
+  <script src="index.js"></script>
+</body>
+</html>

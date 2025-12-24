@@ -1,0 +1,123 @@
+/* General body */
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: #faf3e0; /* Café cream background */
+}
+/* Navbar container */
+#navbar {
+    position: absolute;
+    top: 20px;     /* distance from top */
+    right: 20px;   /* distance from right - THIS makes it go to the corner */
+}
+
+/* Remove list bullets */
+#navbar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 20px;  /* spacing between menu items */
+}
+
+/* Links style */
+#navbar ul li a {
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    color: #fff;
+    background: #6f4e37;  /* coffee brown */
+    padding: 8px 15px;
+    border-radius: 8px;
+}
+
+/* Hover effect */
+#navbar ul li a:hover {
+    background: #3e2c20;
+}
+
+
+/* Header */
+header {
+    background: #6f4e37; /* Coffee brown */
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+/* Banner */
+.banner {
+    background: url('images/coffee.jpg') no-repeat center/cover;
+    color: white;
+    padding: 40px;
+    height:300px;
+    text-align: center;
+    font-size: larger;
+}
+
+/* About, Contact */
+.about, .contact {
+    padding: 40px;
+    text-align: center;
+}
+.about {
+  font-family: "Bangers", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+/* Menu Section */
+.menu {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.menu .items {
+    display: flex;           /* Make horizontal */
+    justify-content: center; /* Center horizontally */
+    flex-wrap: wrap;         /* Wrap on smaller screens */
+    gap: 40px;               /* Space between columns */
+}
+
+.menu .items .menu-category {
+    text-align: center;
+    min-width: 180px;        /* Make all columns same width */
+}
+
+.menu .items h3 {
+    color: #6f4e37;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.menu .items ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.menu .items li {
+    background: white;
+    margin: 8px 0;
+    padding: 12px;
+    border-radius: 8px;
+    border-left: 5px solid #6f4e37;
+    box-shadow: 0 0 5px #c7bfb4;
+    font-size: 17px;
+}
+
+/* Contact */
+.contact p {
+    font-size: 18px;
+    margin: 8px 0;
+    font-style: italic;
+}
+
+/* Footer */
+footer {
+    background: #3e2c20;
+    color: white;
+    padding: 12px;
+    text-align: center;
+}
